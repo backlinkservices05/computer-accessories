@@ -1,0 +1,1409 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mahakaal Shoes Collection | Trends Here</title>
+
+    <meta name="description"
+          content="Discover trendy footwear at Mahakaal Shoes Collection. Explore stylish shoes, sneakers, casual footwear and more.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <style>
+
+        /* =========================
+           RESET
+        ========================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Inter", sans-serif;
+            background: #f8f8f8;
+            color: #111;
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        button,
+        input {
+            font-family: inherit;
+        }
+
+
+        /* =========================
+           HEADER
+        ========================= */
+
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.94);
+            backdrop-filter: blur(14px);
+            border-bottom: 1px solid rgba(0,0,0,0.07);
+        }
+
+        .nav {
+            max-width: 1200px;
+            margin: auto;
+            min-height: 72px;
+            padding: 0 18px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 19px;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+        }
+
+        .logo span {
+            display: block;
+            font-size: 10px;
+            font-weight: 500;
+            color: #777;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-top: 2px;
+        }
+
+        .nav-links {
+            display: none;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            font-size: 14px;
+            font-weight: 600;
+            color: #333;
+            transition: 0.25s ease;
+        }
+
+        .nav-links a:hover {
+            color: #b30000;
+        }
+
+        .menu-btn {
+            width: 42px;
+            height: 42px;
+            border: 0;
+            background: #111;
+            color: white;
+            border-radius: 50%;
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+
+        /* =========================
+           MOBILE MENU
+        ========================= */
+
+        .mobile-menu {
+            position: fixed;
+            top: 72px;
+            left: 0;
+            width: 100%;
+            background: white;
+            padding: 20px;
+            display: none;
+            z-index: 999;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+        }
+
+        .mobile-menu.active {
+            display: block;
+        }
+
+        .mobile-menu a {
+            display: block;
+            padding: 14px 4px;
+            font-weight: 600;
+            border-bottom: 1px solid #eee;
+        }
+
+
+        /* =========================
+           HERO
+        ========================= */
+
+        .hero {
+            min-height: 100vh;
+            padding: 72px 18px 30px;
+
+            display: flex;
+            align-items: center;
+
+            position: relative;
+            overflow: hidden;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    rgba(0,0,0,0.78),
+                    rgba(0,0,0,0.35),
+                    rgba(0,0,0,0.08)
+                ),
+                url("https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=2000&q=85")
+                center/cover no-repeat;
+        }
+
+        .hero-content {
+            width: 100%;
+            max-width: 650px;
+            color: white;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-small {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 18px;
+            color: #f1f1f1;
+        }
+
+        .hero h1 {
+            font-size: clamp(42px, 12vw, 82px);
+            line-height: 0.96;
+            letter-spacing: -3px;
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #ffcc00;
+        }
+
+        .hero p {
+            max-width: 460px;
+            font-size: 16px;
+            line-height: 1.7;
+            color: #eee;
+            margin-bottom: 30px;
+        }
+
+        .hero-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: white;
+            color: #111;
+            padding: 15px 25px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 800;
+            transition: 0.3s ease;
+        }
+
+        .hero-btn:hover {
+            transform: translateY(-3px);
+            background: #ffcc00;
+        }
+
+
+        /* =========================
+           SECTION
+        ========================= */
+
+        .section {
+            padding: 75px 18px;
+        }
+
+        .section-inner {
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .section-header {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+
+        .section-label {
+            font-size: 11px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #b30000;
+        }
+
+        .section-title {
+            font-size: clamp(30px, 7vw, 48px);
+            line-height: 1.05;
+            letter-spacing: -1.5px;
+        }
+
+        .section-description {
+            color: #666;
+            line-height: 1.7;
+            max-width: 600px;
+            font-size: 14px;
+        }
+
+
+        /* =========================
+           PRODUCT CAROUSEL
+        ========================= */
+
+        .carousel-wrapper {
+            position: relative;
+        }
+
+        .products {
+            display: flex;
+            gap: 16px;
+            overflow-x: auto;
+            scroll-behavior: smooth;
+            scrollbar-width: none;
+            padding: 5px 2px 20px;
+            scroll-snap-type: x mandatory;
+        }
+
+        .products::-webkit-scrollbar {
+            display: none;
+        }
+
+        .product-card {
+            flex: 0 0 78%;
+            max-width: 310px;
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            scroll-snap-align: start;
+            border: 1px solid #eee;
+            transition: 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 18px 45px rgba(0,0,0,0.09);
+        }
+
+        .product-image {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            object-fit: cover;
+            display: block;
+        }
+
+        .product-info {
+            padding: 18px;
+        }
+
+        .product-name {
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .product-price {
+            font-size: 18px;
+            font-weight: 800;
+            margin-bottom: 15px;
+        }
+
+        .product-btn {
+            width: 100%;
+            border: 0;
+            background: #111;
+            color: white;
+            padding: 12px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 13px;
+            font-weight: 700;
+            transition: 0.25s ease;
+        }
+
+        .product-btn:hover {
+            background: #b30000;
+        }
+
+        .carousel-controls {
+            display: flex;
+            justify-content: flex-end;
+            gap: 8px;
+            margin-top: 5px;
+        }
+
+        .carousel-arrow {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            border: 1px solid #ddd;
+            background: white;
+            cursor: pointer;
+            font-size: 18px;
+        }
+
+
+        /* =========================
+           WHY US
+        ========================= */
+
+        .features {
+            background: #111;
+            color: white;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 14px;
+            margin-top: 35px;
+        }
+
+        .feature {
+            padding: 25px;
+            border: 1px solid rgba(255,255,255,0.12);
+            border-radius: 18px;
+            background: rgba(255,255,255,0.04);
+        }
+
+        .feature-icon {
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+
+        .feature h3 {
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+
+        .feature p {
+            color: #aaa;
+            line-height: 1.6;
+            font-size: 13px;
+        }
+
+
+        /* =========================
+           ENQUIRY
+        ========================= */
+
+        .enquiry-box {
+            background: white;
+            border-radius: 24px;
+            padding: 25px;
+            border: 1px solid #eee;
+            max-width: 700px;
+            margin: auto;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.06);
+        }
+
+        .selected-items {
+            background: #f6f6f6;
+            padding: 15px;
+            border-radius: 12px;
+            margin: 15px 0 20px;
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+        .selected-items strong {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 12px;
+            font-weight: 700;
+            margin-bottom: 7px;
+        }
+
+        .form-group input {
+            width: 100%;
+            border: 1px solid #ddd;
+            padding: 14px;
+            border-radius: 10px;
+            outline: none;
+            font-size: 14px;
+        }
+
+        .form-group input:focus {
+            border-color: #111;
+        }
+
+        .email-btn {
+            width: 100%;
+            border: 0;
+            background: #111;
+            color: white;
+            padding: 15px;
+            border-radius: 11px;
+            cursor: pointer;
+            font-weight: 800;
+            font-size: 14px;
+        }
+
+        .email-btn:hover {
+            background: #b30000;
+        }
+
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        footer {
+            background: #0a0a0a;
+            color: white;
+            padding: 45px 18px 25px;
+        }
+
+        .footer-inner {
+            max-width: 1200px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .footer-brand {
+            font-size: 20px;
+            font-weight: 800;
+        }
+
+        .footer-tagline {
+            color: #999;
+            font-size: 13px;
+            margin-top: 6px;
+        }
+
+        .footer-email {
+            color: #ddd;
+            font-size: 13px;
+        }
+
+        .copyright {
+            border-top: 1px solid #222;
+            margin-top: 20px;
+            padding-top: 20px;
+            color: #777;
+            font-size: 11px;
+        }
+
+
+        /* =========================
+           WHATSAPP
+        ========================= */
+
+        .whatsapp {
+            position: fixed;
+            right: 18px;
+            bottom: 18px;
+
+            width: 58px;
+            height: 58px;
+
+            background: #25D366;
+            color: white;
+
+            border-radius: 50%;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            font-size: 28px;
+
+            z-index: 9999;
+
+            box-shadow: 0 8px 25px rgba(37,211,102,0.35);
+
+            transition: 0.3s ease;
+        }
+
+        .whatsapp:hover {
+            transform: scale(1.08);
+        }
+
+
+        /* =========================
+           DESKTOP
+        ========================= */
+
+        @media (min-width: 768px) {
+
+            .nav {
+                padding: 0 30px;
+            }
+
+            .nav-links {
+                display: flex;
+            }
+
+            .menu-btn {
+                display: none;
+            }
+
+            .hero {
+                padding-left: 7%;
+                padding-right: 7%;
+            }
+
+            .section {
+                padding: 100px 30px;
+            }
+
+            .section-header {
+                flex-direction: row;
+                justify-content: space-between;
+                align-items: end;
+            }
+
+            .product-card {
+                flex-basis: 280px;
+            }
+
+            .features-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .footer-inner {
+                flex-direction: row;
+                justify-content: space-between;
+                align-items: center;
+            }
+
+        }
+
+
+        @media (min-width: 1100px) {
+
+            .hero {
+                min-height: 720px;
+            }
+
+            .product-card {
+                flex-basis: 280px;
+            }
+
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     HEADER
+========================= -->
+
+<header class="header">
+
+    <nav class="nav">
+
+        <a href="#" class="logo">
+            mahakaalshoescollection
+            <span>Trends Here</span>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">Collection</a></li>
+            <li><a href="#about">Why Us</a></li>
+            <li><a href="#enquiry">Enquiry</a></li>
+        </ul>
+
+        <button class="menu-btn" id="menuBtn">
+            ☰
+        </button>
+
+    </nav>
+
+</header>
+
+
+<!-- MOBILE MENU -->
+
+<div class="mobile-menu" id="mobileMenu">
+    <a href="#home">Home</a>
+    <a href="#products">Collection</a>
+    <a href="#about">Why Us</a>
+    <a href="#enquiry">Enquiry</a>
+</div>
+
+
+<!-- =========================
+     HERO
+========================= -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <span class="hero-small">
+            mahakaalshoescollection
+        </span>
+
+        <h1>
+            Trends<br>
+            <span>Here.</span>
+        </h1>
+
+        <p>
+            Step into style with our latest collection of
+            fashionable, comfortable and everyday footwear.
+        </p>
+
+        <a href="#products" class="hero-btn">
+            Shop Now →
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     PRODUCTS
+========================= -->
+
+<section class="section" id="products">
+
+    <div class="section-inner">
+
+        <div class="section-header">
+
+            <div>
+                <div class="section-label">
+                    Our Collection
+                </div>
+
+                <h2 class="section-title">
+                    Find Your<br>Perfect Pair
+                </h2>
+            </div>
+
+            <p class="section-description">
+                Explore our latest footwear collection.
+                Choose your favourite pair and send us an enquiry.
+            </p>
+
+        </div>
+
+
+        <div class="carousel-wrapper">
+
+            <div class="products" id="productCarousel">
+
+
+                <!-- PRODUCT 1 -->
+
+                <article class="product-card">
+
+                    <img
+                        class="product-image"
+                        src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=85"
+                        alt="Classic Red Sneakers"
+                    >
+
+                    <div class="product-info">
+
+                        <h3 class="product-name">
+                            Classic Red Sneakers
+                        </h3>
+
+                        <div class="product-price">
+                            ₹1,499
+                        </div>
+
+                        <button
+                            class="product-btn"
+                            onclick="addProduct('Classic Red Sneakers', '₹1,499')">
+                            Add to Enquiry
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 2 -->
+
+                <article class="product-card">
+
+                    <img
+                        class="product-image"
+                        src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=700&q=85"
+                        alt="Casual White Sneakers"
+                    >
+
+                    <div class="product-info">
+
+                        <h3 class="product-name">
+                            Casual White Sneakers
+                        </h3>
+
+                        <div class="product-price">
+                            ₹1,799
+                        </div>
+
+                        <button
+                            class="product-btn"
+                            onclick="addProduct('Casual White Sneakers', '₹1,799')">
+                            Add to Enquiry
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 3 -->
+
+                <article class="product-card">
+
+                    <img
+                        class="product-image"
+                        src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=700&q=85"
+                        alt="Premium Black Shoes"
+                    >
+
+                    <div class="product-info">
+
+                        <h3 class="product-name">
+                            Premium Black Shoes
+                        </h3>
+
+                        <div class="product-price">
+                            ₹1,999
+                        </div>
+
+                        <button
+                            class="product-btn"
+                            onclick="addProduct('Premium Black Shoes', '₹1,999')">
+                            Add to Enquiry
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 4 -->
+
+                <article class="product-card">
+
+                    <img
+                        class="product-image"
+                        src="https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=700&q=85"
+                        alt="Street Style Sneakers"
+                    >
+
+                    <div class="product-info">
+
+                        <h3 class="product-name">
+                            Street Style Sneakers
+                        </h3>
+
+                        <div class="product-price">
+                            ₹1,699
+                        </div>
+
+                        <button
+                            class="product-btn"
+                            onclick="addProduct('Street Style Sneakers', '₹1,699')">
+                            Add to Enquiry
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 5 -->
+
+                <article class="product-card">
+
+                    <img
+                        class="product-image"
+                        src="https://images.unsplash.com/photo-1495555961986-6d4c1ecb7be3?auto=format&fit=crop&w=700&q=85"
+                        alt="Fashion Casual Shoes"
+                    >
+
+                    <div class="product-info">
+
+                        <h3 class="product-name">
+                            Fashion Casual Shoes
+                        </h3>
+
+                        <div class="product-price">
+                            ₹1,299
+                        </div>
+
+                        <button
+                            class="product-btn"
+                            onclick="addProduct('Fashion Casual Shoes', '₹1,299')">
+                            Add to Enquiry
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+
+            <div class="carousel-controls">
+
+                <button
+                    class="carousel-arrow"
+                    onclick="moveCarousel(-1)">
+                    ←
+                </button>
+
+                <button
+                    class="carousel-arrow"
+                    onclick="moveCarousel(1)">
+                    →
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     WHY US
+========================= -->
+
+<section class="section features" id="about">
+
+    <div class="section-inner">
+
+        <div class="section-label">
+            Why Choose Us
+        </div>
+
+        <h2 class="section-title">
+            Style Meets<br>Comfort.
+        </h2>
+
+
+        <div class="features-grid">
+
+            <div class="feature">
+
+                <div class="feature-icon">
+                    👟
+                </div>
+
+                <h3>
+                    Trendy Collection
+                </h3>
+
+                <p>
+                    Discover fashionable footwear designed
+                    for today's styles and everyday looks.
+                </p>
+
+            </div>
+
+
+            <div class="feature">
+
+                <div class="feature-icon">
+                    ✨
+                </div>
+
+                <h3>
+                    Quality First
+                </h3>
+
+                <p>
+                    Carefully selected footwear with a focus
+                    on comfort, style and everyday usability.
+                </p>
+
+            </div>
+
+
+            <div class="feature">
+
+                <div class="feature-icon">
+                    🤝
+                </div>
+
+                <h3>
+                    Easy Enquiry
+                </h3>
+
+                <p>
+                    Select your favourite products and
+                    contact us directly for availability.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     ENQUIRY
+========================= -->
+
+<section class="section" id="enquiry">
+
+    <div class="section-inner">
+
+        <div class="section-header">
+
+            <div>
+
+                <div class="section-label">
+                    Get In Touch
+                </div>
+
+                <h2 class="section-title">
+                    Send Your<br>Enquiry
+                </h2>
+
+            </div>
+
+            <p class="section-description">
+                Select products from the collection,
+                enter your details and send your enquiry.
+            </p>
+
+        </div>
+
+
+        <div class="enquiry-box">
+
+            <div class="selected-items" id="selectedItems">
+
+                <strong>
+                    Selected Products
+                </strong>
+
+                No products selected yet.
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="customerName">
+                    Your Name
+                </label>
+
+                <input
+                    type="text"
+                    id="customerName"
+                    placeholder="Enter your name"
+                    required
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="customerPhone">
+                    Phone Number
+                </label>
+
+                <input
+                    type="tel"
+                    id="customerPhone"
+                    placeholder="Enter your phone number"
+                    required
+                >
+
+            </div>
+
+
+            <button
+                class="email-btn"
+                onclick="sendEmail()">
+
+                Send Enquiry via Email
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+    <div class="footer-inner">
+
+        <div>
+
+            <div class="footer-brand">
+                mahakaalshoescollection
+            </div>
+
+            <div class="footer-tagline">
+                Trends Here
+            </div>
+
+        </div>
+
+
+        <div class="footer-email">
+            backlinkservices05@gmail.com
+        </div>
+
+    </div>
+
+
+    <div class="footer-inner">
+
+        <div class="copyright">
+            © 2026 mahakaalshoescollection. All Rights Reserved.
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- =========================
+     WHATSAPP
+========================= -->
+
+<a
+    href="https://wa.me/9310500306"
+    target="_blank"
+    rel="noopener"
+    class="whatsapp"
+    aria-label="Chat on WhatsApp">
+
+    <span>◉</span>
+
+</a>
+
+
+<script>
+
+    /* =========================
+       MOBILE MENU
+    ========================= */
+
+    const menuBtn = document.getElementById("menuBtn");
+    const mobileMenu = document.getElementById("mobileMenu");
+
+    menuBtn.addEventListener("click", function () {
+
+        mobileMenu.classList.toggle("active");
+
+    });
+
+
+    document.querySelectorAll(".mobile-menu a").forEach(function(link) {
+
+        link.addEventListener("click", function() {
+
+            mobileMenu.classList.remove("active");
+
+        });
+
+    });
+
+
+    /* =========================
+       PRODUCT SELECTION
+    ========================= */
+
+    let selectedProducts = [];
+
+
+    function addProduct(name, price) {
+
+        const alreadyAdded = selectedProducts.some(function(product) {
+            return product.name === name;
+        });
+
+
+        if (!alreadyAdded) {
+
+            selectedProducts.push({
+                name: name,
+                price: price
+            });
+
+        }
+
+
+        updateSelectedProducts();
+
+
+        document.getElementById("enquiry").scrollIntoView({
+            behavior: "smooth"
+        });
+
+    }
+
+
+    function updateSelectedProducts() {
+
+        const box = document.getElementById("selectedItems");
+
+
+        if (selectedProducts.length === 0) {
+
+            box.innerHTML = `
+                <strong>Selected Products</strong>
+                No products selected yet.
+            `;
+
+            return;
+        }
+
+
+        let html = "<strong>Selected Products</strong>";
+
+
+        selectedProducts.forEach(function(product, index) {
+
+            html += `
+                <div>
+                    ${index + 1}. ${product.name} - ${product.price}
+                </div>
+            `;
+
+        });
+
+
+        box.innerHTML = html;
+
+    }
+
+
+    /* =========================
+       SEND EMAIL
+    ========================= */
+
+    function sendEmail() {
+
+        const name =
+            document.getElementById("customerName").value.trim();
+
+        const phone =
+            document.getElementById("customerPhone").value.trim();
+
+
+        if (!name) {
+
+            alert("Please enter your name.");
+
+            document
+                .getElementById("customerName")
+                .focus();
+
+            return;
+
+        }
+
+
+        if (!phone) {
+
+            alert("Please enter your phone number.");
+
+            document
+                .getElementById("customerPhone")
+                .focus();
+
+            return;
+
+        }
+
+
+        if (selectedProducts.length === 0) {
+
+            alert("Please select at least one product.");
+
+            return;
+
+        }
+
+
+        let items = "";
+
+        selectedProducts.forEach(function(product, index) {
+
+            items +=
+                `${index + 1}. ${product.name} - ${product.price}%0D%0A`;
+
+        });
+
+
+        const subject =
+            encodeURIComponent(
+                "New Product Enquiry - Mahakaal Shoes Collection"
+            );
+
+
+        const body =
+            `Customer Name: ${encodeURIComponent(name)}` +
+            `%0D%0A` +
+            `Phone Number: ${encodeURIComponent(phone)}` +
+            `%0D%0A%0D%0A` +
+            `Selected Items:%0D%0A` +
+            items;
+
+
+        const emailUrl =
+            `mailto:backlinkservices05@gmail.com?subject=${subject}&body=${body}`;
+
+
+        window.location.href = emailUrl;
+
+    }
+
+
+    /* =========================
+       CAROUSEL
+    ========================= */
+
+    const carousel =
+        document.getElementById("productCarousel");
+
+
+    function moveCarousel(direction) {
+
+        const card =
+            carousel.querySelector(".product-card");
+
+
+        const cardWidth =
+            card.offsetWidth + 16;
+
+
+        carousel.scrollBy({
+
+            left: direction * cardWidth,
+
+            behavior: "smooth"
+
+        });
+
+    }
+
+
+    /* =========================
+       AUTO SLIDE
+    ========================= */
+
+    let autoSlide =
+        setInterval(function() {
+
+            const maxScroll =
+                carousel.scrollWidth -
+                carousel.clientWidth;
+
+
+            if (carousel.scrollLeft >= maxScroll - 10) {
+
+                carousel.scrollTo({
+                    left: 0,
+                    behavior: "smooth"
+                });
+
+            } else {
+
+                moveCarousel(1);
+
+            }
+
+        }, 3500);
+
+
+    /* Stop autoplay while user interacts */
+
+    carousel.addEventListener("mouseenter", function() {
+
+        clearInterval(autoSlide);
+
+    });
+
+
+    carousel.addEventListener("mouseleave", function() {
+
+        autoSlide = setInterval(function() {
+
+            const maxScroll =
+                carousel.scrollWidth -
+                carousel.clientWidth;
+
+
+            if (carousel.scrollLeft >= maxScroll - 10) {
+
+                carousel.scrollTo({
+                    left: 0,
+                    behavior: "smooth"
+                });
+
+            } else {
+
+                moveCarousel(1);
+
+            }
+
+        }, 3500);
+
+    });
+
+</script>
+
+</body>
+</html>
+```
